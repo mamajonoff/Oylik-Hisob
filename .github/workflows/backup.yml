@@ -2,8 +2,8 @@ name: Kunlik zaxira (Telegram)
 
 on:
   schedule:
-    # Har kuni 02:00 UTC = Toshkent vaqti bilan 07:00
-    - cron: "0 2 * * *"
+    # Har kuni 17:00 UTC = Toshkent vaqti bilan 22:00
+    - cron: "0 17 * * *"
   workflow_dispatch: # qo'lda ishga tushirish uchun
 
 permissions:
