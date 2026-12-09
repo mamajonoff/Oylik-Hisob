@@ -32,7 +32,7 @@ service cloud.firestore {
 ```
 
 ## Kunlik zaxira (Telegram)
-`.github/workflows/backup.yml` har kuni Toshkent vaqti bilan 07:00 da bazani JSON fayl qilib
+`.github/workflows/backup.yml` har kuni Toshkent vaqti bilan 22:00 da bazani JSON fayl qilib
 Telegram botga yuboradi (`scripts/backup_to_telegram.py`). Zaxira olinmasa, botga ogohlantirish keladi.
 
 **Sozlash** (GitHub → repo → Settings → Secrets and variables → Actions → New repository secret):
