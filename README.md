@@ -30,3 +30,19 @@ service cloud.firestore {
   }
 }
 ```
+
+## Kunlik zaxira (Telegram)
+`.github/workflows/backup.yml` har kuni Toshkent vaqti bilan 07:00 da bazani JSON fayl qilib
+Telegram botga yuboradi (`scripts/backup_to_telegram.py`). Zaxira olinmasa, botga ogohlantirish keladi.
+
+**Sozlash** (GitHub → repo → Settings → Secrets and variables → Actions → New repository secret):
+- `TELEGRAM_BOT_TOKEN` — @BotFather bergan token
+- `TELEGRAM_CHAT_ID` — zaxira yuboriladigan chat ID (botga biror xabar yozib, `https://api.telegram.org/bot<TOKEN>/getUpdates` dan `chat.id` ni oling)
+
+Qo'lda sinash: GitHub → Actions → "Kunlik zaxira (Telegram)" → Run workflow.
+
+Fayl tuzilmasi: `{ backupDate, source, data: { employees, historyList, attendanceRecords, workRecords } }`.
+Yangi serverga ko'chirishda `data` ichidagi to'rtta maydon aynan ilova ishlatadigan ma'lumotlar.
+
+Eslatma: bazaga Firebase Auth bilan himoya qo'yilsa, skript (hozir ochiq o'qish ishlatadi)
+service account bilan ishlashga o'zgartirilishi kerak.
